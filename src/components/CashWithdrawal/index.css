@@ -1,0 +1,71 @@
+/* Write your CSS here */
+* {
+  margin: 0px;
+  box-sizing: border-box;
+}
+.bg {
+  background-color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background-color: #150b3e;
+  color: #585076;
+  max-width: 600px;
+  width: 90%;
+  min-height: 600px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: 35px;
+}
+.user {
+  display: flex;
+  margin-bottom: 20px;
+}
+.s {
+  font-size: 24px;
+  background-color: #c7d2fe;
+  width: 60px;
+  height: 60px;
+  text-align: center;
+  border-radius: 50%;
+  margin-right: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.name {
+  align-self: center;
+}
+.balance {
+  display: flex;
+  justify-content: space-between;
+}
+.pp {
+  font-size: 50px;
+  font-weight: bold;
+  color: #d4d2db;
+}
+.w {
+  margin-top: 10px;
+  margin-bottom: 12px;
+  color: #d4d2db;
+  font-size: 30px;
+  font-weight: bold;
+}
+ul {
+  display: flex;
+  list-style-type: none;
+  flex-wrap: wrap;
+  padding: 20px;
+  min-width: 600px;
+}
+.kk{
+  font-size: 30px;
+  font-weight: bold;
+  
+}

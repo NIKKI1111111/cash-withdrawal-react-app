@@ -1,0 +1,13 @@
+/* Write your CSS here */
+button {
+  width: 230px;
+  height: 60px;
+  margin-right: 20px;
+  margin-bottom: 30px;
+  font-size: 40px;
+  margin-top: 20px;
+  background-color: #382f5a;
+  color: #d4d2db;
+  border-radius: 5px;
+  border: 2px solid #d4d2db;
+}
